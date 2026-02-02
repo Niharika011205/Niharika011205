@@ -32,7 +32,7 @@ I am actively seeking **Software Development / AI-ML internship opportunities** 
 ![GitHub](https://skillicons.dev/icons?i=github)
 ![VS Code](https://skillicons.dev/icons?i=vscode)
 ![Postman](https://skillicons.dev/icons?i=postman)
-![AWS](https://skillicons.dev/icons?i=aws)
+
 
 ---
 
@@ -45,8 +45,8 @@ I am actively seeking **Software Development / AI-ML internship opportunities** 
 ---
 
 ## 🚀 Projects
-- **LifeScroll** – Full-stack Blog Platform (MERN Stack)  
-- **Nivonix AI** – Intelligent Chatbot using Google Gemini API  
+- **LifeScroll** – Full-stack Blog Platform (MERN Stack)   Check here : https://lifescroll-3.onrender.com/
+- **Nivonix AI** – Intelligent Chatbot using Google Gemini API   Check here  : https://nivonix-ai-chatbot.vercel.app/
 - **Hybrid Movie Recommendation System** – Machine Learning based  
 
 ---
